@@ -1,0 +1,29 @@
+James Smith
+
+badge
+
+Champs
+
+game
+
+Kart Brothers
+
+sudo su - ec2-user
+ls -l *.py
+
+rich 1_player_score_get_item.py -n -g --pager
+python3 1_player_score_get_item.python3
+
+rich 2_player_score_query.py -n -g --pager
+
+rich 3_player_score_query_with_filter.py -n -g --pager
+
+python3 3_player_score_query_with_filter.py
+
+Champs
+
+rich 6_player_score_query_with_gsi.py -n -g --pager.
+
+python3 6_player_score_query_with_gsi.py
+
+Zombie Invaders

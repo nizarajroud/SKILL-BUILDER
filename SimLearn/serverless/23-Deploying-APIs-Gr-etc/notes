@@ -1,0 +1,20 @@
+[https://d2zgbucw8g4dy8.cloudfront.net/?folder=/home/ec2-user/environment](https://d2zgbucw8g4dy8.cloudfront.net/?folder=/home/ec2-user/environment)
+C0d3P4SS!
+python3 --version
+python3 -m venv .venv
+source .venv/bin/activate
+pip install aws-sam-cli
+sam init
+1
+1
+MyAPI
+python 3.11
+cd MyAPI
+sam build
+sam deploy --guided
+MyAPIStack
+
+AutoPublishAlias: live
+DeploymentPreference:
+Type: Canary10Percent5Minutes
+sam validate

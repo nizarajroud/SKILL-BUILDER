@@ -1,0 +1,20 @@
+aws ec2 create-traffic-mirror-target \
+    --network-interface-id eni-0c7dda1bd791ccae7 \
+    --description "Traffic mirror target for monitoring"
+
+
+    sudo tcpdump -i any -n port 4789 -v
+    sudo tcpdump -i any -n 'udp port 4789' -XX
+
+    ---
+# Capture VXLAN traffic and filter for your specific IPs
+sudo tcpdump -i any -n 'udp port 4789' -w vxlan_capture.pcap -c 100
+
+# Extract packets with your target IPs from the hex dump
+sudo tcpdump -r vxlan_capture.pcap -n 'udp port 4789' -XX | \
+grep -A 20 -B 5 "10\.0\.2\.10\|10\.0\.3\.10"
+----------------
+sudo tcpdump -lnv icmp
+
+sudo tcpdump -lnvX icmp
+j4mc0mPl3t3d

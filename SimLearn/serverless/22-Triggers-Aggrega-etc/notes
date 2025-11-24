@@ -1,0 +1,13 @@
+votes
+id
+dynamodb
+3.10
+dynamodbstreams-newvotes
+
+{
+"id": "234",
+"improvement": "MORE_TREES",
+"region": "SOUTH"
+}
+
+arn:aws:dynamodb:us-east-1:733231434463:table/votes

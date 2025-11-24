@@ -1,0 +1,18 @@
+arn:aws:lambda:us-east-1:733231434463:function:process_s3_event
+
+arn:aws:lambda:us-east-1:733231434463:function:rekognition_helper
+
+arn:aws:lambda:us-east-1:733231434463:function:comprehend_helper
+lab-bucket-1d438450
+
+arn:aws:states:us-east-1:733231434463:stateMachine:MyStateMachine-38417191
+
+Negative:
+aws s3 cp guitar.png s3://lab-bucket-1d438450 --metadata '{"message":"I hate this song and the band"}'
+
+Positive:
+aws s3 cp drum.png s3://lab-bucket-1d438450 --metadata '{"message":"I love this song and the band"}'
+
+[https://sqs.us-east-1.amazonaws.com/733231434463/sqs1](https://sqs.us-east-1.amazonaws.com/733231434463/sqs1)
+
+arn:aws:sqs:us-east-1:733231434463:sqs1

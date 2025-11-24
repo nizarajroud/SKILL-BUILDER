@@ -1,0 +1,7 @@
+createBucket
+[addObjects.py](http://addobjects.py/)
+#Create a Lambda function that checks if an S3 bucket nizar-889859585755 exists.
+
+aws lambda update-function-configuration \
+--function-name addObjects \
+--handler addObjects.lambda_handler

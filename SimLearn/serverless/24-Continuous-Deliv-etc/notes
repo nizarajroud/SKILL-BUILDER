@@ -1,0 +1,28 @@
+mkdir my-repository
+
+cd my-repostiory
+
+sam init
+
+python3 --version
+Python 3.12.9
+
+resolve_s3 = false
+
+aws s3 ls
+
+sudo apt-get install zip
+
+cd ..
+zip -r my-repository.zip my-repository/ -x "*.git*"
+aws s3 cp my-repository.zip s3://sam-bucket-70043650
+
+sam-app-build
+
+my-repository.zip
+
+sam-app-build
+pipeline-stack
+my-repository/outputtemplate.yaml
+
+"message":  "hello world -  continuous delivery activated!"

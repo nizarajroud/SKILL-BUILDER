@@ -1,0 +1,6 @@
+aws ec2 create-traffic-mirror-target \
+    --network-interface-id eni-0c7dda1bd791ccae7 \
+    --description "Traffic mirror target for monitoring"
+
+
+    sudo tcpdump -i any host 10.0.2.10 -w traffic.pcap
